@@ -1,0 +1,22 @@
+* {
+    box-sizing: border-box; 
+    margin: 0; 
+    padding: 0; 
+}
+
+body {
+    background-color: #D8EBFE;
+} 
+
+h1 {
+    margin-left: 10px; 
+    font-family: 'kadwa', 'comic neue', 'serif'; 
+    color: #2B5589; 
+}
+
+p {
+    margin: 10px; 
+    font-family: 'comic neue', 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif; 
+    font-weight: lighter; 
+    color: #020B39; 
+}
